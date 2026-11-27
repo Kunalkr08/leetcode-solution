@@ -51,8 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 6
-- **Easy:** 0 · **Medium:** 5 · **Hard:** 1
+- **Total problems:** 7
+- **Easy:** 0 · **Medium:** 6 · **Hard:** 1
 
 ## Solved Problems
 
@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Count Zero Request Servers | Medium | java | Array | [View](./array/count-zero-request-servers/solution.java) |
 | Edit Distance | Medium | java | String | [View](./string/edit-distance/solution.java) |
 | Longest Palindromic Subsequence | Medium | java | String | [View](./string/longest-palindromic-subsequence/solution.java) |
+| Maximum Number of Items From Sale I | Medium | java | Array | [View](./array/maximum-number-of-items-from-sale-i/solution.java) |
 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | java | Array | [View](./array/minimum-operations-to-make-elements-within-k-subarrays-equal/solution.java) |
 | Perfect Squares | Medium | java | Math | [View](./math/perfect-squares/solution.java) |
 | Process Tasks Using Servers | Medium | java | Array | [View](./array/process-tasks-using-servers/solution.java) |
