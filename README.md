@@ -51,8 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 7
-- **Easy:** 0 · **Medium:** 6 · **Hard:** 1
+- **Total problems:** 8
+- **Easy:** 0 · **Medium:** 6 · **Hard:** 2
 
 ## Solved Problems
 
@@ -64,5 +64,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Maximum Number of Items From Sale I | Medium | java | Array | [View](./array/maximum-number-of-items-from-sale-i/solution.java) |
 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | java | Array | [View](./array/minimum-operations-to-make-elements-within-k-subarrays-equal/solution.java) |
 | Perfect Squares | Medium | java | Math | [View](./math/perfect-squares/solution.java) |
+| Process Restricted Friend Requests | Hard | java | Union-Find | [View](./union-find/process-restricted-friend-requests/solution.java) |
 | Process Tasks Using Servers | Medium | java | Array | [View](./array/process-tasks-using-servers/solution.java) |
 <!-- LEETCODE-SYNC:END -->
