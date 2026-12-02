@@ -51,8 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 9
-- **Easy:** 0 · **Medium:** 7 · **Hard:** 2
+- **Total problems:** 10
+- **Easy:** 0 · **Medium:** 8 · **Hard:** 2
 
 ## Solved Problems
 
@@ -66,5 +66,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Perfect Squares | Medium | java | Math | [View](./math/perfect-squares/solution.java) |
 | Process Restricted Friend Requests | Hard | java | Union-Find | [View](./union-find/process-restricted-friend-requests/solution.java) |
 | Process Tasks Using Servers | Medium | java | Array | [View](./array/process-tasks-using-servers/solution.java) |
+| Smallest String With Swaps | Medium | cpp | Array | [View](./array/smallest-string-with-swaps/solution.cpp) |
 | Ugly Number III | Medium | java | Math | [View](./math/ugly-number-iii/solution.java) |
 <!-- LEETCODE-SYNC:END -->
