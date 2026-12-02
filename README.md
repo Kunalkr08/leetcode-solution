@@ -51,13 +51,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 10
-- **Easy:** 0 · **Medium:** 8 · **Hard:** 2
+- **Total problems:** 11
+- **Easy:** 0 · **Medium:** 9 · **Hard:** 2
 
 ## Solved Problems
 
 | Problem | Difficulty | Language | Topic | Solution |
 |---|---|---|---|---|
+| Apply Discount Every n Orders | Medium | java | Array | [View](./array/apply-discount-every-n-orders/solution.java) |
 | Count Zero Request Servers | Medium | java | Array | [View](./array/count-zero-request-servers/solution.java) |
 | Edit Distance | Medium | java | String | [View](./string/edit-distance/solution.java) |
 | Longest Palindromic Subsequence | Medium | java | String | [View](./string/longest-palindromic-subsequence/solution.java) |
