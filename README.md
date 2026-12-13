@@ -51,8 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 12
-- **Easy:** 0 · **Medium:** 10 · **Hard:** 2
+- **Total problems:** 13
+- **Easy:** 1 · **Medium:** 10 · **Hard:** 2
 
 ## Solved Problems
 
@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Count Zero Request Servers | Medium | java | Array | [View](./array/count-zero-request-servers/solution.java) |
 | Edit Distance | Medium | java | String | [View](./string/edit-distance/solution.java) |
 | Longest Palindromic Subsequence | Medium | java | String | [View](./string/longest-palindromic-subsequence/solution.java) |
+| Longest Subsequence With Prime Differences I | Easy | java | Uncategorized | [View](./uncategorized/longest-subsequence-with-prime-differences-i/solution.java) |
 | Longest Subsequence With Prime Differences II | Medium | java | Uncategorized | [View](./uncategorized/longest-subsequence-with-prime-differences-ii/solution.java) |
 | Maximum Number of Items From Sale I | Medium | java | Array | [View](./array/maximum-number-of-items-from-sale-i/solution.java) |
 | Minimum Operations to Make Elements Within K Subarrays Equal | Hard | java | Array | [View](./array/minimum-operations-to-make-elements-within-k-subarrays-equal/solution.java) |
