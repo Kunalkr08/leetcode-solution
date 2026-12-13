@@ -51,14 +51,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!-- LEETCODE-SYNC:START -->
 ## Statistics
 
-- **Total problems:** 13
-- **Easy:** 1 · **Medium:** 10 · **Hard:** 2
+- **Total problems:** 14
+- **Easy:** 1 · **Medium:** 11 · **Hard:** 2
 
 ## Solved Problems
 
 | Problem | Difficulty | Language | Topic | Solution |
 |---|---|---|---|---|
 | Apply Discount Every n Orders | Medium | java | Array | [View](./array/apply-discount-every-n-orders/solution.java) |
+| Count Pairs With Equal Digit Sum and Index Gap | Medium | java | Uncategorized | [View](./uncategorized/count-pairs-with-equal-digit-sum-and-index-gap/solution.java) |
 | Count Zero Request Servers | Medium | java | Array | [View](./array/count-zero-request-servers/solution.java) |
 | Edit Distance | Medium | java | String | [View](./string/edit-distance/solution.java) |
 | Longest Palindromic Subsequence | Medium | java | String | [View](./string/longest-palindromic-subsequence/solution.java) |
